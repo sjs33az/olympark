@@ -1,6 +1,6 @@
 import ParkingNow from './components/ParkingNow.jsx'
 import TransitGuide from './components/TransitGuide.jsx'
-import FacilityMap from './components/FacilityMap.jsx'
+// import FacilityMap from './components/FacilityMap.jsx' // 기능 3 보류
 
 // 화면 전체 틀. 기능 1·2·3을 각각 부품(컴포넌트)으로 만들어 여기에 끼워 넣는다.
 export default function App() {
@@ -19,7 +19,8 @@ export default function App() {
         <TransitGuide />
       </section>
 
-      <FacilityMap />
+      {/* 기능 3(편의시설 지도)은 보류. 주차·공연 기능 완성 후 좌표를 채워 다시 켠다 */}
+      {/* <FacilityMap /> */}
 
       <footer className="muted">
         데이터: 한국체육산업개발(주) 올림픽공원 실시간 주차현황 · 2025 차량입출차·공연·날씨 연계 데이터 · 입출차정보
