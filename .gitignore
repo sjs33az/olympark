@@ -1,0 +1,33 @@
+# 비밀 키
+.env
+.env.*
+!.env.example
+
+# Node / Vite
+node_modules/
+dist/
+*.local
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 원본 데이터 덤프 (용량 큼, 필요 시 재수집)
+data/raw/
+
+# 에디터 / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# 한글 임시 파일
+~$*
+*.hwp.bak
+
+# 기획서·신청서 (개인정보 포함, 공개 저장소에 올리지 않음)
+*.hwp
+*.hwpx
+*.docx
