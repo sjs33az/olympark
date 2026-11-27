@@ -1,3 +1,7 @@
+import ParkingNow from './components/ParkingNow.jsx'
+import TransitGuide from './components/TransitGuide.jsx'
+import FacilityMap from './components/FacilityMap.jsx'
+
 // 화면 전체 틀. 기능 1·2·3을 각각 부품(컴포넌트)으로 만들어 여기에 끼워 넣는다.
 export default function App() {
   return (
@@ -7,20 +11,21 @@ export default function App() {
         <p className="sub">공연 일정으로 미리 보는 주차 혼잡과 대중교통 안내</p>
       </header>
 
-      <section className="card">
-        <h2>지금 주차 현황</h2>
-        <p className="todo">기능 1: 실시간 주차대수 (준비 중)</p>
-      </section>
+      <ParkingNow />
 
       <section className="card">
         <h2>오늘의 공연과 혼잡 예측</h2>
-        <p className="todo">기능 2: 공연 목록, 시간대별 예상 혼잡도, 대중교통 안내 (준비 중)</p>
+        <p className="todo">공연 목록과 시간대별 예상 혼잡도는 2025년 데이터 분석 후 추가됩니다.</p>
+        <TransitGuide />
       </section>
 
-      <section className="card">
-        <h2>공연장 주변 편의시설</h2>
-        <p className="todo">기능 3: 주차장·편의점·식당·화장실·쉴 곳 지도 (준비 중)</p>
-      </section>
+      <FacilityMap />
+
+      <footer className="muted">
+        데이터: 한국체육산업개발(주) 올림픽공원 실시간 주차현황 · 2025 차량입출차·공연·날씨 연계 데이터 · 입출차정보
+        <br />
+        지도: © OpenStreetMap contributors
+      </footer>
     </main>
   )
 }

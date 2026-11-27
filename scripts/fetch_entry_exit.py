@@ -16,7 +16,17 @@ from pathlib import Path
 import requests
 from dotenv import load_dotenv
 
-sys.stdout.reconfigure(encoding="utf-8")
+LOG = Path("data/raw/entry_exit_log.txt")
+
+
+def say(msg):
+    """진행 상황을 기록 파일에 남김 (화면이 없는 백그라운드 실행에서도 동작)"""
+    with open(LOG, "a", encoding="utf-8") as f:
+        f.write(msg + "\n")
+    if sys.stdout:
+        print(msg, flush=True)
+
+
 load_dotenv()
 key = os.getenv("ENTRY_EXIT_SERVICE_KEY")
 url = "https://api.kcisa.kr/openapi/API_CPM_008/request"
@@ -35,11 +45,11 @@ def request_page(page):
         try:
             res = requests.get(url, params={"serviceKey": key, "numOfRows": ROWS, "pageNo": page}, timeout=180)
         except requests.RequestException as e:
-            print(f"  page {page} 시도 {attempt}: 연결 오류 {e}")
+            say(f"  page {page} 시도 {attempt}: 연결 오류 {e}")
             continue
         if res.status_code == 200 and "<item>" in res.text:
             return ET.fromstring(res.content)
-        print(f"  page {page} 시도 {attempt}: 상태 {res.status_code} {res.text[:80]}")
+        say(f"  page {page} 시도 {attempt}: 상태 {res.status_code} {res.text[:80]}")
         if res.status_code == 429:
             time.sleep(WAIT)
     return None
@@ -76,7 +86,7 @@ if first is None:
     sys.exit("1페이지 요청 실패")
 total = int(first.findtext(".//totalCount"))
 pages = math.ceil(total / ROWS)
-print(f"전체 {total:,}건 → {pages}페이지")
+say(f"전체 {total:,}건 → {pages}페이지")
 
 failed = []
 start = time.time()
@@ -90,6 +100,6 @@ for page in range(1, pages + 1):
         continue
     n = save_page(page, root)
     elapsed = time.time() - start
-    print(f"page {page}/{pages}: {n}건 저장 ({elapsed / 60:.1f}분 경과)", flush=True)
+    say(f"page {page}/{pages}: {n}건 저장 ({elapsed / 60:.1f}분 경과)")
 
-print("완료" if not failed else f"실패한 페이지 {failed} → 다시 실행하면 그 페이지만 받음")
+say("완료" if not failed else f"실패한 페이지 {failed} → 다시 실행하면 그 페이지만 받음")

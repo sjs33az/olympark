@@ -35,3 +35,41 @@ header .sub { margin: 0 0 24px; color: var(--muted); }
 }
 .card h2 { font-size: 1.1rem; margin: 0 0 8px; }
 .todo { color: var(--muted); margin: 0; }
+
+.muted { color: var(--muted); font-size: 0.9rem; }
+.error { color: #dc2626; }
+.card-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.card-head h2 { margin: 0; }
+.todo { margin-top: 12px; font-size: 0.85rem; }
+
+button { font: inherit; cursor: pointer; }
+button.ghost {
+  background: transparent; color: var(--text);
+  border: 1px solid var(--line); border-radius: 8px; padding: 4px 10px;
+}
+button:disabled { opacity: 0.6; cursor: default; }
+
+.big-number { font-size: 2.6rem; font-weight: 700; margin: 12px 0 0; line-height: 1.1; }
+.big-number .unit { font-size: 1.1rem; font-weight: 500; margin-left: 4px; color: var(--muted); }
+
+.transit { margin-top: 16px; border-top: 1px solid var(--line); padding-top: 12px; }
+.transit h3 { font-size: 1rem; margin: 0 0 8px; }
+.transit ul { list-style: none; padding: 0; margin: 0 0 8px; }
+.transit li { padding: 6px 0; }
+.line-badge {
+  display: inline-block; color: #fff; font-size: 0.75rem; font-weight: 600;
+  border-radius: 999px; padding: 1px 8px; margin-left: 6px;
+}
+
+.chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 12px; }
+.chip {
+  border: 1.5px solid var(--chip); color: var(--chip); background: transparent;
+  border-radius: 999px; padding: 3px 12px; font-size: 0.85rem;
+}
+.chip.on { background: var(--chip); color: #fff; }
+
+.map-wrap { border-radius: 10px; overflow: hidden; border: 1px solid var(--line); }
+.map { height: 360px; width: 100%; }
+.dev-tool { margin-top: 10px; font-size: 0.85rem; }
+
+footer { margin-top: 24px; line-height: 1.6; font-size: 0.8rem; }
