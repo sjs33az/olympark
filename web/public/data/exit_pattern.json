@@ -1,0 +1,475 @@
+{
+ "source": "한국체육산업개발(주) 올림픽공원 2025 입출차정보 + KOPIS 2025 공연 시각",
+ "generatedAt": "2026-11-27 16:26",
+ "daysUsed": 102,
+ "binMinutes": 10,
+ "exitByHall": {
+  "KSPO DOME": {
+   "days": 79,
+   "peakMin": 80,
+   "peakRatio": 2.05,
+   "busyFromMin": 40,
+   "busyToMin": 110,
+   "clearMin": 130,
+   "dayPeakMedian": 70,
+   "dayPeakQ1": 50,
+   "dayPeakQ3": 90
+  },
+  "티켓링크 라이브 아레나": {
+   "days": 8,
+   "peakMin": 60,
+   "peakRatio": 2.06,
+   "busyFromMin": 50,
+   "busyToMin": 80,
+   "clearMin": 90,
+   "dayPeakMedian": 50,
+   "dayPeakQ1": 40,
+   "dayPeakQ3": 70
+  },
+  "올림픽홀": {
+   "days": 11,
+   "peakMin": 10,
+   "peakRatio": 1.38,
+   "busyFromMin": 0,
+   "busyToMin": 60,
+   "clearMin": 80,
+   "dayPeakMedian": 30,
+   "dayPeakQ1": 0,
+   "dayPeakQ3": 60
+  }
+ },
+ "exitCurve": [
+  {
+   "min": -120,
+   "ratio": 1.21,
+   "median": 1.14
+  },
+  {
+   "min": -110,
+   "ratio": 1.04,
+   "median": 1.06
+  },
+  {
+   "min": -100,
+   "ratio": 0.95,
+   "median": 0.94
+  },
+  {
+   "min": -90,
+   "ratio": 0.94,
+   "median": 0.88
+  },
+  {
+   "min": -80,
+   "ratio": 0.95,
+   "median": 0.94
+  },
+  {
+   "min": -70,
+   "ratio": 0.91,
+   "median": 0.88
+  },
+  {
+   "min": -60,
+   "ratio": 0.89,
+   "median": 0.83
+  },
+  {
+   "min": -50,
+   "ratio": 0.81,
+   "median": 0.74
+  },
+  {
+   "min": -40,
+   "ratio": 0.82,
+   "median": 0.74
+  },
+  {
+   "min": -30,
+   "ratio": 0.86,
+   "median": 0.76
+  },
+  {
+   "min": -20,
+   "ratio": 0.89,
+   "median": 0.76
+  },
+  {
+   "min": -10,
+   "ratio": 0.93,
+   "median": 0.81
+  },
+  {
+   "min": 0,
+   "ratio": 0.96,
+   "median": 0.81
+  },
+  {
+   "min": 10,
+   "ratio": 0.98,
+   "median": 0.79
+  },
+  {
+   "min": 20,
+   "ratio": 1.1,
+   "median": 0.89
+  },
+  {
+   "min": 30,
+   "ratio": 1.36,
+   "median": 1.02
+  },
+  {
+   "min": 40,
+   "ratio": 1.66,
+   "median": 1.24
+  },
+  {
+   "min": 50,
+   "ratio": 1.8,
+   "median": 1.37
+  },
+  {
+   "min": 60,
+   "ratio": 1.86,
+   "median": 1.57
+  },
+  {
+   "min": 70,
+   "ratio": 1.75,
+   "median": 1.31
+  },
+  {
+   "min": 80,
+   "ratio": 1.75,
+   "median": 1.21
+  },
+  {
+   "min": 90,
+   "ratio": 1.58,
+   "median": 1.12
+  },
+  {
+   "min": 100,
+   "ratio": 1.4,
+   "median": 0.98
+  },
+  {
+   "min": 110,
+   "ratio": 1.15,
+   "median": 0.75
+  },
+  {
+   "min": 120,
+   "ratio": 1.0,
+   "median": 0.61
+  },
+  {
+   "min": 130,
+   "ratio": 0.75,
+   "median": 0.42
+  },
+  {
+   "min": 140,
+   "ratio": 0.56,
+   "median": 0.34
+  },
+  {
+   "min": 150,
+   "ratio": 0.41,
+   "median": 0.27
+  },
+  {
+   "min": 160,
+   "ratio": 0.33,
+   "median": 0.21
+  },
+  {
+   "min": 170,
+   "ratio": 0.25,
+   "median": 0.17
+  }
+ ],
+ "entryCurve": [
+  {
+   "min": -480,
+   "ratio": 0.8,
+   "median": 0.84
+  },
+  {
+   "min": -470,
+   "ratio": 0.86,
+   "median": 0.88
+  },
+  {
+   "min": -460,
+   "ratio": 0.95,
+   "median": 0.94
+  },
+  {
+   "min": -450,
+   "ratio": 1.03,
+   "median": 1.02
+  },
+  {
+   "min": -440,
+   "ratio": 1.1,
+   "median": 1.11
+  },
+  {
+   "min": -430,
+   "ratio": 1.19,
+   "median": 1.16
+  },
+  {
+   "min": -420,
+   "ratio": 1.09,
+   "median": 1.03
+  },
+  {
+   "min": -410,
+   "ratio": 1.16,
+   "median": 1.15
+  },
+  {
+   "min": -400,
+   "ratio": 1.33,
+   "median": 1.23
+  },
+  {
+   "min": -390,
+   "ratio": 1.36,
+   "median": 1.19
+  },
+  {
+   "min": -380,
+   "ratio": 1.56,
+   "median": 1.31
+  },
+  {
+   "min": -370,
+   "ratio": 1.59,
+   "median": 1.27
+  },
+  {
+   "min": -360,
+   "ratio": 1.28,
+   "median": 1.06
+  },
+  {
+   "min": -350,
+   "ratio": 1.47,
+   "median": 1.17
+  },
+  {
+   "min": -340,
+   "ratio": 1.54,
+   "median": 1.18
+  },
+  {
+   "min": -330,
+   "ratio": 1.62,
+   "median": 1.19
+  },
+  {
+   "min": -320,
+   "ratio": 1.68,
+   "median": 1.26
+  },
+  {
+   "min": -310,
+   "ratio": 1.65,
+   "median": 1.21
+  },
+  {
+   "min": -300,
+   "ratio": 1.61,
+   "median": 1.19
+  },
+  {
+   "min": -290,
+   "ratio": 1.7,
+   "median": 1.21
+  },
+  {
+   "min": -280,
+   "ratio": 1.8,
+   "median": 1.23
+  },
+  {
+   "min": -270,
+   "ratio": 2.1,
+   "median": 1.29
+  },
+  {
+   "min": -260,
+   "ratio": 2.18,
+   "median": 1.3
+  },
+  {
+   "min": -250,
+   "ratio": 2.18,
+   "median": 1.29
+  },
+  {
+   "min": -240,
+   "ratio": 2.07,
+   "median": 1.27
+  },
+  {
+   "min": -230,
+   "ratio": 2.01,
+   "median": 1.36
+  },
+  {
+   "min": -220,
+   "ratio": 2.16,
+   "median": 1.41
+  },
+  {
+   "min": -210,
+   "ratio": 2.16,
+   "median": 1.46
+  },
+  {
+   "min": -200,
+   "ratio": 2.25,
+   "median": 1.47
+  },
+  {
+   "min": -190,
+   "ratio": 2.36,
+   "median": 1.43
+  },
+  {
+   "min": -180,
+   "ratio": 2.12,
+   "median": 1.4
+  },
+  {
+   "min": -170,
+   "ratio": 2.23,
+   "median": 1.36
+  },
+  {
+   "min": -160,
+   "ratio": 2.26,
+   "median": 1.45
+  },
+  {
+   "min": -150,
+   "ratio": 2.3,
+   "median": 1.51
+  },
+  {
+   "min": -140,
+   "ratio": 2.59,
+   "median": 1.56
+  },
+  {
+   "min": -130,
+   "ratio": 2.59,
+   "median": 1.53
+  },
+  {
+   "min": -120,
+   "ratio": 4.06,
+   "median": 1.53
+  },
+  {
+   "min": -110,
+   "ratio": 3.58,
+   "median": 1.52
+  },
+  {
+   "min": -100,
+   "ratio": 4.09,
+   "median": 1.44
+  },
+  {
+   "min": -90,
+   "ratio": 4.39,
+   "median": 1.61
+  },
+  {
+   "min": -80,
+   "ratio": 4.37,
+   "median": 1.66
+  },
+  {
+   "min": -70,
+   "ratio": 4.68,
+   "median": 1.67
+  },
+  {
+   "min": -60,
+   "ratio": 4.29,
+   "median": 1.66
+  },
+  {
+   "min": -50,
+   "ratio": 4.33,
+   "median": 1.6
+  },
+  {
+   "min": -40,
+   "ratio": 4.16,
+   "median": 1.57
+  },
+  {
+   "min": -30,
+   "ratio": 3.89,
+   "median": 1.48
+  },
+  {
+   "min": -20,
+   "ratio": 3.54,
+   "median": 1.37
+  },
+  {
+   "min": -10,
+   "ratio": 2.98,
+   "median": 1.14
+  },
+  {
+   "min": 0,
+   "ratio": 2.75,
+   "median": 0.94
+  },
+  {
+   "min": 10,
+   "ratio": 2.41,
+   "median": 0.82
+  },
+  {
+   "min": 20,
+   "ratio": 2.61,
+   "median": 0.78
+  },
+  {
+   "min": 30,
+   "ratio": 2.41,
+   "median": 0.74
+  },
+  {
+   "min": 40,
+   "ratio": 2.42,
+   "median": 0.7
+  },
+  {
+   "min": 50,
+   "ratio": 2.4,
+   "median": 0.67
+  }
+ ],
+ "summary": {
+  "exitPeakMin": 60,
+  "exitPeakRatio": 1.86,
+  "exitHalfMin": 130,
+  "exitShareFirst30": 0.149,
+  "exitShareFirst60": 0.38,
+  "entryPeakMin": -70,
+  "entryPeakRatio": 4.68,
+  "entryRiseMin": -270
+ }
+}

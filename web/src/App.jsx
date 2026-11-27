@@ -1,9 +1,26 @@
+import { useEffect, useState } from 'react'
 import ParkingNow from './components/ParkingNow.jsx'
-import TransitGuide from './components/TransitGuide.jsx'
+import ShowForecast from './components/ShowForecast.jsx'
 // import FacilityMap from './components/FacilityMap.jsx' // 기능 3 보류
 
-// 화면 전체 틀. 기능 1·2·3을 각각 부품(컴포넌트)으로 만들어 여기에 끼워 넣는다.
+// 데이터 파일(public/data/*.json)을 한 번 읽어 오는 도우미
+function useJson(name) {
+  const [data, setData] = useState(null)
+  useEffect(() => {
+    fetch(`${import.meta.env.BASE_URL}data/${name}`)
+      .then((r) => r.json())
+      .then(setData)
+      .catch(() => setData(null))
+  }, [name])
+  return data
+}
+
+// 화면 전체 틀. 분석 결과(patterns.json)와 공연 일정(shows.json)을 각 기능에 나눠 준다.
 export default function App() {
+  const patterns = useJson('patterns.json')
+  const shows = useJson('shows.json')
+  const exitPattern = useJson('exit_pattern.json')
+
   return (
     <main className="app">
       <header>
@@ -11,21 +28,28 @@ export default function App() {
         <p className="sub">공연 일정으로 미리 보는 주차 혼잡과 대중교통 안내</p>
       </header>
 
-      <ParkingNow />
+      <ParkingNow patterns={patterns} shows={shows} />
 
-      <section className="card">
-        <h2>오늘의 공연과 혼잡 예측</h2>
-        <p className="todo">공연 목록과 시간대별 예상 혼잡도는 2025년 데이터 분석 후 추가됩니다.</p>
-        <TransitGuide />
-      </section>
+      {patterns && shows ? (
+        <ShowForecast patterns={patterns} shows={shows} exitPattern={exitPattern} />
+      ) : (
+        <section className="card">
+          <p className="muted">예측 데이터를 불러오는 중…</p>
+        </section>
+      )}
 
       {/* 기능 3(편의시설 지도)은 보류. 주차·공연 기능 완성 후 좌표를 채워 다시 켠다 */}
       {/* <FacilityMap /> */}
 
       <footer className="muted">
-        데이터: 한국체육산업개발(주) 올림픽공원 실시간 주차현황 · 2025 차량입출차·공연·날씨 연계 데이터 · 입출차정보
-        <br />
-        지도: © OpenStreetMap contributors
+        데이터: 한국체육산업개발(주) 올림픽공원 실시간 주차현황 · 2025 차량입출차·공연·날씨 연계 데이터 · 입출차정보 ·
+        공연정보 / 예술경영지원센터 KOPIS 공연예술통합전산망
+        {shows && (
+          <>
+            <br />
+            공연 일정 갱신 {shows.updatedAt}
+          </>
+        )}
       </footer>
     </main>
   )
