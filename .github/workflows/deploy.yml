@@ -1,0 +1,45 @@
+# GitHub Pages 자동 배포
+# main 브랜치에 push할 때마다 web/ 을 빌드해서 https://sjs33az.github.io/olympark/ 에 올린다.
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main] # main에 올릴 때마다 실행
+  workflow_dispatch: # Actions 화면에서 수동 실행도 가능
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+      - run: npm ci # 부품 설치 (package-lock.json 그대로)
+        working-directory: web
+      - run: npm run build # 완성본 web/dist 만들기
+        working-directory: web
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: web/dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
