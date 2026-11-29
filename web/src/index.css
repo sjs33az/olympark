@@ -158,3 +158,26 @@ footer { margin-top: 24px; line-height: 1.6; font-size: 0.8rem; }
 .plan-main { font-size: 1rem; line-height: 1.5; }
 .plan-exit .plan-main strong { font-variant-numeric: tabular-nums; }
 .plan-peak { padding-top: 8px !important; border-top: 1px solid var(--line); }
+
+/* ── 실시간 이용률 ── */
+.rate { font-size: 1.4rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+
+/* ── 출구 지도 ── */
+.parking-map { margin-top: 14px; }
+.pm-title { font-weight: 600; margin: 0 0 6px; }
+.map-sm { height: 300px; }
+.gate-bubble {
+  position: absolute; transform: translate(-50%, calc(-100% - 8px));
+  display: flex; flex-direction: column; align-items: center; gap: 0;
+  background: #fff; color: #1c1f24; border: 2px solid #1c1f24; border-radius: 14px;
+  padding: 4px 10px; white-space: nowrap; box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2); line-height: 1.2;
+}
+.gate-bubble::after {
+  content: ''; position: absolute; left: 50%; bottom: -8px; transform: translateX(-50%);
+  border: 8px solid transparent; border-bottom: 0; border-top-color: #1c1f24;
+}
+.gate-bubble .gb-name { font-size: 11px; color: #6b7280; }
+.gate-bubble .gb-pct { font-size: 17px; font-weight: 700; }
+.gate-bubble .gb-tag { font-size: 10px; font-weight: 700; color: #fff; background: #0aac23; border-radius: 6px; padding: 0 5px; margin-top: 2px; }
+.gate-bubble.gate-low { border-color: #0aac23; }
+.gate-bubble.gate-low::after { border-top-color: #0aac23; }

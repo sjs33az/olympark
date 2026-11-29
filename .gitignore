@@ -33,3 +33,7 @@ Thumbs.db
 *.docx
 # 개인 공부용 노트북 (공개 저장소에 올리지 않음)
 notebooks/
+
+# SQL 공부용 SQLite DB (약 200MB, load_sqlite.py로 언제든 다시 만들 수 있음)
+data/*.db
+data/*.db-journal

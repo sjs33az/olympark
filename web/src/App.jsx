@@ -20,15 +20,16 @@ export default function App() {
   const patterns = useJson('patterns.json')
   const shows = useJson('shows.json')
   const exitPattern = useJson('exit_pattern.json')
+  const exitGates = useJson('exit_gates.json')
 
   return (
     <main className="app">
       <header>
         <h1>올림픽공원 공연날, 차 가져갈까?</h1>
-        <p className="sub">공연 일정으로 미리 보는 주차 혼잡과 대중교통 안내</p>
+        <p className="sub">공연 일정으로 미리보는 올공 주차장 혼잡도</p>
       </header>
 
-      <ParkingNow patterns={patterns} shows={shows} />
+      <ParkingNow patterns={patterns} shows={shows} exitGates={exitGates} />
 
       {patterns && shows ? (
         <ShowForecast patterns={patterns} shows={shows} exitPattern={exitPattern} />
