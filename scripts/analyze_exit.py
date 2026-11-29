@@ -27,6 +27,8 @@ EXIT_WIN = (-120, 180)  # 종료 기준 -2시간 ~ +3시간
 ENTRY_WIN = (-480, 60)  # 시작 기준 -8시간 ~ +1시간
 FMT = "%Y-%m-%d %H:%M"
 MIN_RECORDS_PER_DAY = 2000  # 이보다 기록이 적은 날은 데이터 누락으로 보고 제외
+# 8·9·11·12월은 모두 정확히 65,534건 → 엑셀 행 제한으로 잘린 자료라 제외 (다른 달은 19만~30만 건)
+TRUNCATED_MONTHS = {"2025-08", "2025-09", "2025-11", "2025-12"}
 
 # ── 1. 날짜별 기준 공연 ──
 by_date = defaultdict(list)
@@ -63,7 +65,7 @@ for path in sorted(glob.glob("data/raw/entry_exit/page_*.csv")):
             if ENTRY_WIN[0] <= m < ENTRY_WIN[1]:
                 entry_bins[t_in[:10]][int(m // BIN) * BIN] += 1
 
-days = sorted(d for d in anchor if records_per_day[d] >= MIN_RECORDS_PER_DAY)
+days = sorted(d for d in anchor if records_per_day[d] >= MIN_RECORDS_PER_DAY and d[:7] not in TRUNCATED_MONTHS)
 print(f"2025 큰 공연날 {len(anchor)}일 중 입출차 기록이 충분한 날 {len(days)}일 분석")
 
 
