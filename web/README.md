@@ -1,16 +1,13 @@
-# React + Vite
+# web — 올림픽공원 공연날, 차 가져갈까? (프론트엔드)
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Vite + React 정적 사이트입니다. 프로젝트 전체 설명은 [루트 README](../README.md)를 보세요.
 
-Currently, two official plugins are available:
+```bash
+npm install
+npm run dev      # 개발 서버 http://localhost:5173
+npm run build    # 배포용 완성본 → dist/
+```
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- `src/components/` 화면 부품 (ParkingNow, ShowForecast, HourlyChart 등)
+- `src/lib/forecast.js` 예측 계산 (날짜 유형, 혼잡 단계, 출차·도착 안내)
+- `public/data/` 분석 결과 JSON (`patterns.json`, `exit_pattern.json`, `shows.json`)

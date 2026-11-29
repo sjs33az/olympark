@@ -104,10 +104,15 @@ API 키는 `.env` 같은 파일에 두고 git에 올리지 않는다 (`.gitignor
 - 공익성: 공연일 주차 수요를 대중교통으로 분산, 교통혼잡·탄소배출 감소
 - 운영계획: GitHub Pages 무료 운영 → 수상 시 독립 서버·도메인 이전, 2028년까지 유지
 
-## 다음 할 일
-1. 문화공공데이터광장(id=675) / 공공데이터포털(공연정보, 대관정보) 활용신청 → 키를 `.env`에 저장
-2. git init, Vite + React 뼈대, `.gitignore`
-3. 키 없이 가능한 것부터: 실시간 주차 표시, 편의시설 지도
-4. 2025 연계 데이터 수집·검증·분석 → 공연날 시간대별 패턴 JSON
-5. 혼잡 예측 화면, GitHub Pages 배포
-6. 기획서 상세 부분 작성 (분석 결과 숫자 포함, 화면 캡처)
+## 배포·운영 (2026-11-27)
+- 저장소 https://github.com/sjs33az/olympark (Public), 서비스 https://sjs33az.github.io/olympark/
+- `.github/workflows/deploy.yml`: main push 시 web 빌드·배포. `update-shows.yml`: 매일 05:00 KST KOPIS 일정 갱신 커밋 후 deploy 실행 (Secret `KOPIS_SERVICE_KEY`)
+- 봇이 매일 커밋 → 로컬은 push 전에 항상 `git pull --rebase`
+- 커밋 이메일은 noreply(`258213694+sjs33az@users.noreply.github.com`). `notebooks/`는 개인 공부용으로 git 제외(기록에서도 삭제함)
+- 기획서 2차: `공공데이터_활용_사례_2차.hwp` (한글 COM 자동화로 표 칸 114·117·119·121·124·126·128·130·132 채움). 1-3에 서비스 주소 기입 완료
+
+## 다음 할 일 (2026-11-29 일요일 기준)
+1. 입출차 다운로드 마무리(216/242, 실패 페이지 재실행) → `analyze_exit.py` 재실행 → README·기획서 숫자 확정, 8·9월 65,534건 최종 확인
+2. 화면 캡처 → 기획서 1-3·3, README에 삽입
+3. 기획서 2차 검토·다듬기, 참가신청서·동의서 작성 → 월요일(11/30) 제출 목표
+4. 선택: SQLite 적재(`scripts/load_sqlite.py`, 사용자 SQL 공부용), PWA, 편의시설 지도
