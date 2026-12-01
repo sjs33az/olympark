@@ -25,14 +25,16 @@ export default function App() {
   return (
     <main className="app">
       <header>
-        <h1>올림픽공원 공연날, 차 가져갈까?</h1>
+        <h1>
+          <span aria-hidden="true">🌳</span> 올림픽공원 공연날, 차 가져갈까?
+        </h1>
         <p className="sub">공연 일정으로 미리보는 올공 주차장 혼잡도</p>
       </header>
 
-      <ParkingNow patterns={patterns} shows={shows} exitGates={exitGates} />
+      <ParkingNow patterns={patterns} shows={shows} />
 
       {patterns && shows ? (
-        <ShowForecast patterns={patterns} shows={shows} exitPattern={exitPattern} />
+        <ShowForecast patterns={patterns} shows={shows} exitPattern={exitPattern} exitGates={exitGates} />
       ) : (
         <section className="card">
           <p className="muted">예측 데이터를 불러오는 중…</p>

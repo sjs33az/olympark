@@ -181,3 +181,35 @@ footer { margin-top: 24px; line-height: 1.6; font-size: 0.8rem; }
 .gate-bubble .gb-tag { font-size: 10px; font-weight: 700; color: #fff; background: #0aac23; border-radius: 6px; padding: 0 5px; margin-top: 2px; }
 .gate-bubble.gate-low { border-color: #0aac23; }
 .gate-bubble.gate-low::after { border-top-color: #0aac23; }
+
+/* ── 12/1 수정 ── */
+/* 그래프: 평소 막대는 연한 파랑, 지금 시각·누른 막대는 보라색으로 뚜렷하게 */
+:root { --bar: #84b9f3; --bar-hl: #6d28d9; }
+@media (prefers-color-scheme: dark) { :root { --bar: #2f6db8; --bar-hl: #b794f6; } }
+.chart .bar { fill: var(--bar); transition: fill 0.12s; }
+.chart .bar-now,
+.chart .bar-hover { fill: var(--bar-hl); opacity: 1; }
+.plan-tag-in { background: var(--bar-hl); }
+
+/* 큰 숫자 옆 % + 배지를 한 덩어리로 */
+.rate-group { display: inline-flex; align-items: center; gap: 8px; white-space: nowrap; }
+
+/* "추정" 배지가 글자 단위로 쪼개지지 않게 */
+.est { white-space: nowrap; display: inline-block; }
+.s-time { white-space: nowrap; }
+
+/* 출차 아래 출구 지도, 도착의 입구 안내 */
+.plan-sub { padding: 4px 0 10px 0; }
+.plan-sub .parking-map { margin-top: 6px; }
+.plan-gate { margin-top: 6px !important; }
+.sessions-small li { opacity: 0.85; }
+
+/* 실시간 지도 말풍선, 출입문 이름표 */
+.live-bubble .gb-pct small { font-size: 12px; font-weight: 500; color: #6b7280; }
+.live-bubble .gb-tag { color: #fff; }
+.gate-label {
+  background: rgba(255, 255, 255, 0.9); border: 0; box-shadow: none; padding: 0 4px;
+  font-size: 11px; font-weight: 600; color: #1c1f24;
+}
+.gate-label::before { display: none; }
+@media (prefers-color-scheme: dark) { .plan-tag-in { color: #1c1f24; } }

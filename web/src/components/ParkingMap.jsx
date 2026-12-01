@@ -1,20 +1,19 @@
 import { MapContainer, TileLayer, Marker } from 'react-leaflet'
 import L from 'leaflet'
 import 'leaflet/dist/leaflet.css'
+import { GATES } from './LiveMap.jsx'
 
-// 지도: 북2·동2·남2문(서로 연결된 중앙 주차장의 출입문) 위에
-// "공연이 끝난 뒤 2시간 동안 이 출구로 나간 차의 비율"을 말풍선으로 표시한다.
-// 공연이 없는 날은 평소 저녁(17~22시) 출구 비율을 보여준다.
-// 실시간 API는 세 문 합계 1개 숫자만 주기 때문에, 문별 '실시간' 대수는 알 수 없다.
+// 출구 지도 ("차를 가져간다면 → 출차" 안에 표시)
+// 2025년 같은 공연장 공연날, 공연이 끝난 뒤 2시간 동안 각 출구로 나간 차의 비율을 말풍선으로 보여준다.
+// 좌표: 북2문·남2문은 OpenStreetMap, 동2문은 OSM에 없어 네이버지도 '동2문주차장' 위치로 맞춤.
+// 북2문은 강동대로 쪽 정문 대신 네이버지도의 '북2문' 주차장(P) 쪽으로 조금 당김.
 
-// 좌표: 북2문·남2문은 OpenStreetMap, 동2문은 OSM에 없어 네이버지도 '올림픽공원동2문주차장'
-// (올림픽공원역 9호선 출입구 바로 서쪽) 위치를 보고 맞춤
-const GATES = [
-  { key: '북2문', lat: 37.52395, lng: 127.12795 },
-  { key: '동2문', lat: 37.5171, lng: 127.1296 },
-  { key: '남2문', lat: 37.51449, lng: 127.12197 },
+// 세 문이 모두 보이도록 범위로 맞춘다. 말풍선이 표시 지점 위로 올라가므로 위쪽 여백을 크게
+const BOUNDS = [
+  [37.5138, 127.1212],
+  [37.5235, 127.1305],
 ]
-const CENTER = [37.5192, 127.1255]
+const BOUNDS_OPTIONS = { paddingTopLeft: [20, 80], paddingBottomRight: [20, 10] }
 
 function bubble(gate, share, isLowest) {
   const pct = share != null ? `${Math.round(share * 100)}%` : '–'
@@ -30,22 +29,17 @@ function bubble(gate, share, isLowest) {
   })
 }
 
-export default function ParkingMap({ exitGates, hallGroup }) {
-  if (!exitGates) return null
-  const data = hallGroup && exitGates.afterShow[hallGroup]
-  const share = data ? data.share : exitGates.normalEvening.share
-  // 세 문만 비교해서 가장 적은 곳 표시
-  const lowest = GATES.reduce((a, b) => ((share[b.key] ?? 1) < (share[a.key] ?? 1) ? b : a)).key
+export function lowestGate(share) {
+  return GATES.reduce((a, b) => ((share[b.key] ?? 1) < (share[a.key] ?? 1) ? b : a)).key
+}
 
+export default function ParkingMap({ share, caption }) {
+  if (!share) return null
+  const lowest = lowestGate(share)
   return (
     <div className="parking-map">
-      <p className="pm-title">
-        {data
-          ? `공연이 끝난 뒤 2시간, 출구별로 나간 차 비율`
-          : '평소 저녁(17~22시) 출구별로 나간 차 비율'}
-      </p>
       <div className="map-wrap">
-        <MapContainer center={CENTER} zoom={15} scrollWheelZoom={false} className="map map-sm">
+        <MapContainer bounds={BOUNDS} boundsOptions={BOUNDS_OPTIONS} scrollWheelZoom={false} className="map map-sm">
           <TileLayer
             attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
             url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
@@ -55,13 +49,7 @@ export default function ParkingMap({ exitGates, hallGroup }) {
           ))}
         </MapContainer>
       </div>
-      <p className="muted small">
-        {data
-          ? `2025년 ${hallGroup} 공연날 ${data.days}일, 공연 종료 후 출차 ${data.cars.toLocaleString()}대 기준. `
-          : '2025년 공연 없는 날 기준. '}
-        북2·동2·남2문은 하나로 이어진 주차장의 출입문이라 어느 문으로든 나갈 수 있어요. 비율이 낮은 출구가 상대적으로 덜
-        붐빕니다.
-      </p>
+      {caption && <p className="muted small">{caption}</p>}
     </div>
   )
 }
