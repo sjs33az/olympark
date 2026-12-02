@@ -23,7 +23,7 @@ if sys.stdout:
 load_dotenv()
 KEY = os.getenv("KOPIS_SERVICE_KEY")
 BASE = "https://www.kopis.or.kr/openApi/restful"
-HEADERS = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) olympark-parking-forecast"}
+HEADERS = {"User-Agent": "schedule-client/1.0"}
 FACILITY = "FC001247"  # 올림픽공원
 DAYS_AHEAD = 30
 OUT = Path("web/public/data/shows.json")
@@ -113,17 +113,22 @@ def main():
     while True:
         root = call("pblprfr", stdate=today.strftime("%Y%m%d"), eddate=end.strftime("%Y%m%d"),
                     cpage=page, rows=100, prfplccd=FACILITY)
-        rows = [row_of(db) for db in root.iter("db")] if root is not None else []
+        if root is None:
+            sys.exit("KOPIS 목록 조회 실패 → 기존 shows.json 유지")
+        rows = [row_of(db) for db in root.iter("db")]
         listing += rows
         if len(rows) < 100:
             break
         page += 1
 
+    if not listing:
+        sys.exit("공연 목록이 비어 있음 → 기존 shows.json 유지")
+
     shows, sessions = [], []
     for item in listing:
         d = call(f"pblprfr/{item['mt20id']}")
         if d is None or d.find("db") is None:
-            continue
+            sys.exit(f"KOPIS 상세 조회 실패({item['mt20id']}) → 기존 shows.json 유지")
         info = row_of(d.find("db"))
         # 공연장 이름: '올림픽공원 (KSPO DOME(체조경기장))' → 괄호 안
         m = re.match(r"올림픽공원\s*\((.*)\)\s*$", info.get("fcltynm", ""))

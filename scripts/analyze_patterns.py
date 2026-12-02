@@ -1,4 +1,10 @@
-"""2025 연계 데이터로 '날짜 유형별 시간대 주차대수 패턴'을 만들어 웹용 JSON으로 저장
+"""2025년 북2·동2·남2문의 '날짜 유형별 시간대 주차대수 패턴'을 만들어 웹용 JSON으로 저장
+
+실시간 API(parking_sum)가 북2·동2·남2문 합계라서, 평소값도 같은 세 문으로 맞춘다.
+  - 주차대수: 입출차 기록에서 세 문으로 들어온 차의 재차 대수 (그 시간이 끝나는 정각 기준)
+  - 공연·휴일 정보: 연계 데이터(kcisa_2025.csv). 이 파일의 주차대수는 공원 전체 문이라 쓰지 않는다
+  - 같은 방식으로 전체 문을 계산하면 연계 데이터 주차대수와 일치한다(실행할 때 확인 출력)
+  - 8·9·11·12월은 입출차 기록이 65,534건에서 잘려 제외
 
 날짜 유형 = 요일 구분(평일 / 주말·공휴일) × 공연 규모(없음 / 중소형 / 대형 / 초대형)
   - 공연 규모는 그날 공연관람객수(동시간대 합계)의 최댓값으로 나눈다
@@ -8,6 +14,7 @@
 
 결과: web/public/data/patterns.json
 """
+import bisect
 import csv
 import glob
 import json
@@ -15,8 +22,8 @@ import re
 import statistics as st
 import sys
 import xml.etree.ElementTree as ET
-from collections import defaultdict
-from datetime import datetime
+from collections import Counter, defaultdict
+from datetime import datetime, timedelta
 from pathlib import Path
 
 if sys.stdout:
@@ -27,6 +34,9 @@ PERF = "data/raw/perf/page_*.xml"
 OUT = Path("web/public/data/patterns.json")
 SCALES = [("none", "공연 없음", 0), ("small", "중소형 공연", 1), ("large", "대형 공연", 8000), ("xlarge", "초대형 공연", 16000)]
 DAYTYPES = {"weekday": "평일", "weekend": "주말·공휴일"}
+GATES = {"북2", "동2", "남2"}  # 실시간 API와 같은 범위
+TRUNCATED_MONTHS = {"2025-08", "2025-09", "2025-11", "2025-12"}
+FMT = "%Y-%m-%d %H:%M:%S"
 MIN_DAYS = 5  # 이보다 적으면 요일 구분 없이 합쳐서 사용
 
 
@@ -43,20 +53,55 @@ def pct(values, q):
     return s[min(len(s) - 1, int(len(s) * q))]
 
 
+# ── 0. 입출차 기록 → 정각 재차 대수 (전체 문 / 세 문) ──
+def next_hour(text):
+    t = datetime.strptime(text, FMT)
+    floor = t.replace(minute=0, second=0)
+    return floor if t == floor else floor + timedelta(hours=1)
+
+
+def running_total(delta):
+    keys, total, values = sorted(delta), 0, []
+    for k in keys:
+        total += delta[k]
+        values.append(total)
+
+    def at(t):
+        i = bisect.bisect_right(keys, t) - 1
+        return values[i] if i >= 0 else 0
+
+    return at
+
+
+delta_all, delta_gates = Counter(), Counter()
+for path in glob.glob("data/raw/entry_exit/page_*.csv"):
+    for r in csv.DictReader(open(path, encoding="utf-8")):
+        t_in, t_out = next_hour(r["입차시간"]), next_hour(r["출차시간"])
+        delta_all[t_in] += 1
+        delta_all[t_out] -= 1
+        if r["입구"].split("문")[0] in GATES:
+            delta_gates[t_in] += 1
+            delta_gates[t_out] -= 1
+occ_all, occ_gates = running_total(delta_all), running_total(delta_gates)
+check = []  # (재구성한 전체 문, 연계 데이터 주차대수)
+
 # ── 1. 하루 단위로 묶기 ──
 days = defaultdict(lambda: {"hours": {}, "aud": 0, "holiday": False, "shows": set()})
 for r in csv.DictReader(open(SRC, encoding="utf-8-sig")):
-    if not r["주차대수"]:
+    if not r["주차대수"] or r["datetime"][:7] in TRUNCATED_MONTHS:
         continue
     d, h = r["datetime"][:10], int(r["datetime"][11:13])
     day = days[d]
-    day["hours"][h] = int(r["주차대수"])
+    t = datetime.strptime(r["datetime"], FMT) + timedelta(hours=1)  # 그 시간이 끝나는 정각
+    day["hours"][h] = occ_gates(t)
+    check.append((occ_all(t), int(r["주차대수"])))
     day["aud"] = max(day["aud"], int(r["공연관람객수"] or 0))
     day["holiday"] |= bool(r["휴일"])
     if r["공연명"]:
         day["shows"].update(s.strip() for s in r["공연명"].split(", "))
 
 complete = {d: v for d, v in days.items() if len(v["hours"]) >= 22}  # 결측이 많은 날 제외
+print(f"확인: 전체 문 재구성 vs 연계 데이터 상관 {st.correlation(*zip(*check)):.4f}, 오차 중앙값 {st.median(abs(a - b) for a, b in check)}")
 print(f"전체 {len(days)}일 중 22시간 이상 기록된 날 {len(complete)}일 사용")
 
 # ── 2. 날짜 유형별 시간대 평균 ──
@@ -123,7 +168,8 @@ for key, p in profiles.items():
 busiest = max(complete.items(), key=lambda kv: max(kv[1]["hours"].values()))
 
 result = {
-    "source": "한국체육산업개발(주) 올림픽공원 2025 차량입출차·공연·날씨 연계 데이터",
+    "source": "한국체육산업개발(주) 올림픽공원 2025 입출차정보(북2·동2·남2문), 공연·휴일은 2025 연계 데이터",
+    "gates": ["북2문", "동2문", "남2문"],
     "generatedAt": datetime.now().strftime("%Y-%m-%d %H:%M"),
     "daysUsed": len(complete),
     "scales": [{"key": k, "label": l, "minAudience": t} for k, l, t in SCALES],

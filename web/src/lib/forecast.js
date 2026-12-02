@@ -79,7 +79,7 @@ export function carPlan(sessions, exitPattern) {
     .filter(Boolean)
   return {
     firstStart,
-    rushFrom: addMinutes(firstStart, entryRiseMin), // 입차가 평소 2배를 넘기 시작
+    rushFrom: addMinutes(firstStart, entryRiseMin), // 입차가 같은 날 공연 7~8시간 전의 2배를 넘기 시작
     arriveBy: addMinutes(firstStart, -120), // 입차 최고조(시작 2시간~1시간 전) 전에 도착
     entryPeakMin,
     exits,
@@ -92,6 +92,8 @@ export function forecastFor(iso, patterns, shows) {
   const dayType = dayTypeOf(iso)
   const scale = scaleOf(sessions, patterns)
   const profile = patterns.profiles[`${dayType}_${scale.key}`]
+  // 표본이 적어 요일 구분 없이 합친 유형은 이름에 밝힌다
+  const typeLabel = `${profile.merged ? '평일·주말 합침' : patterns.dayTypes[dayType]}·${scale.label}`
   const hourly = profile.mean.map((v, h) => ({ hour: h, count: v, level: levelOf(v, patterns.levels) }))
 
   // 관람객에게 중요한 시간대: 첫 공연 3시간 전 ~ 마지막 종료 1시간 후 (공연 없으면 12~22시)
@@ -107,5 +109,5 @@ export function forecastFor(iso, patterns, shows) {
   const peak = hourly
     .filter((d) => d.hour >= focus.from && d.hour <= focus.to)
     .reduce((a, b) => (b.count > a.count ? b : a))
-  return { iso, dayType, dayTypeLabel: patterns.dayTypes[dayType], scale, sessions, profile, hourly, focus, peak }
+  return { iso, dayType, dayTypeLabel: patterns.dayTypes[dayType], typeLabel, scale, sessions, profile, hourly, focus, peak }
 }

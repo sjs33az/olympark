@@ -4,7 +4,7 @@ import LevelBadge from './LevelBadge.jsx'
 import LiveMap from './LiveMap.jsx'
 
 // 동2·남2·북2문 주차장 기준 대수: 한체산 '주차장 예상 이용률 서비스'(ksponco.or.kr/online/main/parking.do)의
-// "○○대 주차 중 / 2,200대 가능" 표기. 혼잡 단계도 같은 페이지 범례(50·70·90%)를 따른다.
+// "○○대 주차 중 / 2,200대 가능" 표기를 정원으로 보고 사용(공식 설명은 확인 못 함). 혼잡 단계도 같은 페이지 범례(50·70·90%)를 따른다.
 const CAPACITY = 2200
 function levelOfRate(rate) {
   if (rate == null) return null
@@ -55,7 +55,7 @@ export default function ParkingNow({ patterns, shows }) {
   if (patterns && shows) {
     const now = updatedAt ?? new Date()
     const f = forecastFor(toISODate(now), patterns, shows)
-    usual = { avg: f.profile.mean[now.getHours()], label: `${f.dayTypeLabel}·${f.scale.label}`, hour: now.getHours() }
+    usual = { avg: f.profile.mean[now.getHours()], label: f.typeLabel, hour: now.getHours() }
   }
   const rate = count != null ? count / CAPACITY : null
   const level = levelOfRate(rate)
@@ -90,11 +90,11 @@ export default function ParkingNow({ patterns, shows }) {
             동2·남2·북2문 주차장에 지금 있는 차량
             {updatedAt && ` · ${updatedAt.toLocaleTimeString('ko-KR', { hour: '2-digit', minute: '2-digit' })} 기준`}
             <br />
-            <span className="small">기준 2,200대·혼잡 단계는 한국체육산업개발 '주차장 예상 이용률 서비스' 기준</span>
+            <span className="small">2,200대와 혼잡 단계는 한국체육산업개발 '주차장 예상 이용률 서비스' 표기를 따름</span>
           </p>
           {usual && diff != null && (
             <p className="compare">
-              평소 이런 날({usual.label}) {usual.hour}시 평균 <strong>{usual.avg.toLocaleString()}대</strong>보다{' '}
+              평소 이런 날({usual.label}) {usual.hour}시 세 문 평균 <strong>{usual.avg.toLocaleString()}대</strong>보다{' '}
               <strong>
                 {Math.abs(diff)}% {diff >= 0 ? '많아요' : '적어요'}
               </strong>

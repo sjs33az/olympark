@@ -22,7 +22,7 @@ function bubble(gate, share, isLowest) {
     html: `<div class="gate-bubble ${isLowest ? 'gate-low' : ''}">
              <span class="gb-name">${gate}</span>
              <span class="gb-pct">${pct}</span>
-             ${isLowest ? '<span class="gb-tag">덜 붐빔</span>' : ''}
+             ${isLowest ? '<span class="gb-tag">비율 최저</span>' : ''}
            </div>`,
     iconSize: null,
     iconAnchor: [0, 0],

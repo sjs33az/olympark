@@ -106,7 +106,7 @@ export default function ShowForecast({ patterns, shows, exitPattern, exitGates }
           {exitShare && (
             <div className="plan-sub">
               <p className="plan-main">
-                나갈 때는 <strong>{lowestGate(exitShare.share)}</strong>이 상대적으로 덜 붐벼요
+                나갈 때는 <strong>{lowestGate(exitShare.share)}</strong>을 이용한 차의 비율이 가장 낮아요
               </p>
               <ParkingMap
                 share={exitShare.share}
@@ -123,11 +123,11 @@ export default function ShowForecast({ patterns, shows, exitPattern, exitGates }
               </p>
               <p className="muted small">
                 첫 공연 {plan.firstStart} 시작 2시간 전부터 1시간 전까지 입차가 가장 몰립니다. 굿즈 구매 등으로{' '}
-                {plan.rushFrom}부터 이미 평소의 2배가 들어와요.
+                {plan.rushFrom}부터는 같은 날 공연 7~8시간 전의 2배가 들어와요.
               </p>
               {entryShare && (
                 <p className="plan-main plan-gate">
-                  들어갈 때는 <strong>{lowestGate(entryShare.share)}</strong>이 상대적으로 덜 붐벼요
+                  들어갈 때는 <strong>{lowestGate(entryShare.share)}</strong>을 이용한 차의 비율이 가장 낮아요
                   <span className="muted small">
                     {' '}
                     (공연 전 3시간 입차 비율: {pctText(entryShare.share, ['북2문', '동2문', '남2문'])})
@@ -213,7 +213,7 @@ export default function ShowForecast({ patterns, shows, exitPattern, exitGates }
         focus={f.sessions.length ? f.focus : null}
       />
       <p className="muted small">
-        2025년 같은 유형의 날({f.dayTypeLabel}·{f.scale.label}) {f.profile.days}일의 시간대별 평균입니다.
+        2025년 같은 유형의 날({f.typeLabel}) {f.profile.days}일의 시간대별 평균입니다(북2·동2·남2문 기준).
         {f.sessions.length > 0 && ' 옅은 회색 구간은 공연 전후 시간, 보라색 막대는 지금 시각입니다.'}
         {ends.length > 0 && ' 공연이 끝난 직후에는 출차가 한꺼번에 몰려 주차장 출구와 주변 도로가 막힙니다.'}
       </p>
