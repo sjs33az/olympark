@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-01 18:14",
+ "updatedAt": "2026-12-03 00:56",
  "source": "KOPIS 공연예술통합전산망",
  "range": [
-  "2026-12-01",
-  "2026-12-31"
+  "2026-12-03",
+  "2027-01-02"
  ],
  "shows": [
   {
@@ -18,6 +18,19 @@
    "timesText": "토요일(18:00), 일요일(17:00)",
    "state": "공연예정",
    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307883_261201_104644.png"
+  },
+  {
+   "id": "PF307629",
+   "name": "마마무 WORLD TOUR: 4WARD FINALE in SEOUL",
+   "hall": "티켓링크 라이브 아레나 (핸드볼경기장)",
+   "seats": 5003,
+   "from": "2027-01-02",
+   "to": "2027-01-03",
+   "runtimeMin": 130,
+   "runtimeEstimated": true,
+   "timesText": "토요일(17:00), 일요일(16:00)",
+   "state": "공연예정",
+   "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307629_261127_103127.jpg"
   },
   {
    "id": "PF307364",
@@ -83,6 +96,19 @@
    "timesText": "목요일(21:00), 금요일(19:00), 토요일 ~ 일요일(18:00)",
    "state": "공연예정",
    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF305815_261109_145843.gif"
+  },
+  {
+   "id": "PF305700",
+   "name": "폭풍우 치는 밤에",
+   "hall": "뮤즈라이브",
+   "seats": 237,
+   "from": "2027-01-02",
+   "to": "2027-07-03",
+   "runtimeMin": 70,
+   "runtimeEstimated": false,
+   "timesText": "토요일 ~ 일요일(14:00), HOL(14:00)",
+   "state": "공연예정",
+   "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF305700_261109_104218.gif"
   },
   {
    "id": "PF304645",
@@ -190,16 +216,6 @@
   }
  ],
  "sessions": [
-  {
-   "date": "2026-12-02",
-   "start": "19:30",
-   "end": "21:30",
-   "endEstimated": false,
-   "showId": "PF293285",
-   "name": "최현우 30주년 기념 공연: LEGACY",
-   "hall": "우리금융아트홀(역도경기장)",
-   "seats": 1184
-  },
   {
    "date": "2026-12-03",
    "start": "19:30",
@@ -849,6 +865,76 @@
    "name": "성시경 연말 콘서트: 성시경",
    "hall": "KSPO DOME(체조경기장)",
    "seats": 15000
+  },
+  {
+   "date": "2027-01-01",
+   "start": "19:00",
+   "end": "21:00",
+   "endEstimated": false,
+   "showId": "PF305815",
+   "name": "성시경 연말 콘서트: 성시경",
+   "hall": "KSPO DOME(체조경기장)",
+   "seats": 15000
+  },
+  {
+   "date": "2027-01-01",
+   "start": "19:30",
+   "end": "21:30",
+   "endEstimated": false,
+   "showId": "PF293285",
+   "name": "최현우 30주년 기념 공연: LEGACY",
+   "hall": "우리금융아트홀(역도경기장)",
+   "seats": 1184
+  },
+  {
+   "date": "2027-01-02",
+   "start": "14:00",
+   "end": "15:10",
+   "endEstimated": false,
+   "showId": "PF305700",
+   "name": "폭풍우 치는 밤에",
+   "hall": "뮤즈라이브",
+   "seats": 237
+  },
+  {
+   "date": "2027-01-02",
+   "start": "15:00",
+   "end": "17:00",
+   "endEstimated": false,
+   "showId": "PF293285",
+   "name": "최현우 30주년 기념 공연: LEGACY",
+   "hall": "우리금융아트홀(역도경기장)",
+   "seats": 1184
+  },
+  {
+   "date": "2027-01-02",
+   "start": "17:00",
+   "end": "19:10",
+   "endEstimated": true,
+   "showId": "PF307629",
+   "name": "마마무 WORLD TOUR: 4WARD FINALE in SEOUL",
+   "hall": "티켓링크 라이브 아레나 (핸드볼경기장)",
+   "seats": 5003
+  },
+  {
+   "date": "2027-01-02",
+   "start": "18:00",
+   "end": "20:00",
+   "endEstimated": false,
+   "showId": "PF305815",
+   "name": "성시경 연말 콘서트: 성시경",
+   "hall": "KSPO DOME(체조경기장)",
+   "seats": 15000
+  },
+  {
+   "date": "2027-01-02",
+   "start": "19:00",
+   "end": "21:00",
+   "endEstimated": false,
+   "showId": "PF293285",
+   "name": "최현우 30주년 기념 공연: LEGACY",
+   "hall": "우리금융아트홀(역도경기장)",
+   "seats": 1184
   }
  ]
 }
