@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-04 05:25",
+ "updatedAt": "2026-12-05 11:14",
  "source": "KOPIS 공연예술통합전산망",
  "range": [
-  "2026-12-04",
-  "2027-01-03"
+  "2026-12-05",
+  "2027-01-04"
  ],
  "shows": [
   {
@@ -172,7 +172,7 @@
    "runtimeMin": 120,
    "runtimeEstimated": false,
    "timesText": "토요일(18:00), 일요일(17:00)",
-   "state": "공연예정",
+   "state": "공연중",
    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF302170_260930_155921.jpg"
   },
   {
@@ -216,26 +216,6 @@
   }
  ],
  "sessions": [
-  {
-   "date": "2026-12-04",
-   "start": "19:00",
-   "end": "21:00",
-   "endEstimated": false,
-   "showId": "PF297746",
-   "name": "이승철 40주년 콘서트, THE VOICE: LEE SEUNG CHU [서울]",
-   "hall": "KSPO DOME(체조경기장)",
-   "seats": 15000
-  },
-  {
-   "date": "2026-12-04",
-   "start": "19:30",
-   "end": "21:30",
-   "endEstimated": false,
-   "showId": "PF293285",
-   "name": "최현우 30주년 기념 공연: LEGACY",
-   "hall": "우리금융아트홀(역도경기장)",
-   "seats": 1184
-  },
   {
    "date": "2026-12-05",
    "start": "15:00",
