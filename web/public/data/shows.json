@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-05 11:14",
+ "updatedAt": "2026-12-06 10:27",
  "source": "KOPIS 공연예술통합전산망",
  "range": [
-  "2026-12-05",
-  "2027-01-04"
+  "2026-12-06",
+  "2027-01-05"
  ],
  "shows": [
   {
@@ -216,56 +216,6 @@
   }
  ],
  "sessions": [
-  {
-   "date": "2026-12-05",
-   "start": "15:00",
-   "end": "17:00",
-   "endEstimated": false,
-   "showId": "PF293285",
-   "name": "최현우 30주년 기념 공연: LEGACY",
-   "hall": "우리금융아트홀(역도경기장)",
-   "seats": 1184
-  },
-  {
-   "date": "2026-12-05",
-   "start": "15:00",
-   "end": "16:20",
-   "endEstimated": false,
-   "showId": "PF286543",
-   "name": "백 번째 리뷰",
-   "hall": "뮤즈라이브",
-   "seats": 237
-  },
-  {
-   "date": "2026-12-05",
-   "start": "16:00",
-   "end": "18:00",
-   "endEstimated": false,
-   "showId": "PF297746",
-   "name": "이승철 40주년 콘서트, THE VOICE: LEE SEUNG CHU [서울]",
-   "hall": "KSPO DOME(체조경기장)",
-   "seats": 15000
-  },
-  {
-   "date": "2026-12-05",
-   "start": "18:00",
-   "end": "20:00",
-   "endEstimated": false,
-   "showId": "PF302170",
-   "name": "비 (RAIN) 콘서트: THE SMOKE",
-   "hall": "올림픽홀",
-   "seats": 2452
-  },
-  {
-   "date": "2026-12-05",
-   "start": "19:00",
-   "end": "21:00",
-   "endEstimated": false,
-   "showId": "PF293285",
-   "name": "최현우 30주년 기념 공연: LEGACY",
-   "hall": "우리금융아트홀(역도경기장)",
-   "seats": 1184
-  },
   {
    "date": "2026-12-06",
    "start": "14:00",
