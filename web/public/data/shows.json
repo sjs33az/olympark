@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-11 18:58",
+ "updatedAt": "2026-12-12 19:25",
  "source": "KOPIS 공연예술통합전산망",
  "range": [
-  "2026-12-11",
-  "2027-01-10"
+  "2026-12-12",
+  "2027-01-11"
  ],
  "shows": [
   {
@@ -29,7 +29,7 @@
    "runtimeMin": 120,
    "runtimeEstimated": false,
    "timesText": "토요일(18:00), 일요일(17:00)",
-   "state": "공연예정",
+   "state": "공연중",
    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307883_261201_104644.png"
   },
   {
@@ -185,7 +185,7 @@
    "runtimeMin": 120,
    "runtimeEstimated": false,
    "timesText": "토요일(18:00), 일요일(17:00)",
-   "state": "공연예정",
+   "state": "공연중",
    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF302745_261007_145954.gif"
   },
   {
@@ -229,26 +229,6 @@
   }
  ],
  "sessions": [
-  {
-   "date": "2026-12-11",
-   "start": "19:00",
-   "end": "21:00",
-   "endEstimated": false,
-   "showId": "PF304126",
-   "name": "박지현 팬콘서트, 멤버쉽 시즌2: 박지현 어워즈 [서울]",
-   "hall": "올림픽홀",
-   "seats": 2452
-  },
-  {
-   "date": "2026-12-11",
-   "start": "19:30",
-   "end": "21:30",
-   "endEstimated": false,
-   "showId": "PF293285",
-   "name": "최현우 30주년 기념 공연: LEGACY",
-   "hall": "우리금융아트홀(역도경기장)",
-   "seats": 1184
-  },
   {
    "date": "2026-12-12",
    "start": "15:00",
