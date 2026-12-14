@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-13 17:23",
+ "updatedAt": "2026-12-14 17:53",
  "source": "KOPIS 공연예술통합전산망",
  "range": [
-  "2026-12-13",
-  "2027-01-12"
+  "2026-12-14",
+  "2027-01-13"
  ],
  "shows": [
   {
@@ -18,19 +18,6 @@
    "timesText": "토요일(18:00), 일요일(17:00)",
    "state": "공연예정",
    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308713_261210_162138.gif"
-  },
-  {
-   "id": "PF307883",
-   "name": "최유리 콘서트: 머무름 [서울 (앵콜) ]",
-   "hall": "티켓링크 라이브 아레나 (핸드볼경기장)",
-   "seats": 5003,
-   "from": "2026-12-12",
-   "to": "2026-12-13",
-   "runtimeMin": 120,
-   "runtimeEstimated": false,
-   "timesText": "토요일(18:00), 일요일(17:00)",
-   "state": "공연중",
-   "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307883_261201_104644.png"
   },
   {
    "id": "PF307629",
@@ -163,32 +150,6 @@
    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF304645_261028_104244.gif"
   },
   {
-   "id": "PF304126",
-   "name": "박지현 팬콘서트, 멤버쉽 시즌2: 박지현 어워즈 [서울]",
-   "hall": "올림픽홀",
-   "seats": 2452,
-   "from": "2026-12-11",
-   "to": "2026-12-13",
-   "runtimeMin": 120,
-   "runtimeEstimated": false,
-   "timesText": "금요일(19:00), 토요일(17:00), 일요일(16:00)",
-   "state": "공연중",
-   "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF304126_261022_111634.jpg"
-  },
-  {
-   "id": "PF302745",
-   "name": "DAVICHI CONCERT: IN OUR SCENES",
-   "hall": "KSPO DOME(체조경기장)",
-   "seats": 15000,
-   "from": "2026-12-12",
-   "to": "2026-12-13",
-   "runtimeMin": 120,
-   "runtimeEstimated": false,
-   "timesText": "토요일(18:00), 일요일(17:00)",
-   "state": "공연중",
-   "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF302745_261007_145954.gif"
-  },
-  {
    "id": "PF302732",
    "name": "박진영 콘서트: WET",
    "hall": "올림픽홀",
@@ -229,56 +190,6 @@
   }
  ],
  "sessions": [
-  {
-   "date": "2026-12-13",
-   "start": "14:00",
-   "end": "16:00",
-   "endEstimated": false,
-   "showId": "PF293285",
-   "name": "최현우 30주년 기념 공연: LEGACY",
-   "hall": "우리금융아트홀(역도경기장)",
-   "seats": 1184
-  },
-  {
-   "date": "2026-12-13",
-   "start": "15:00",
-   "end": "16:20",
-   "endEstimated": false,
-   "showId": "PF286543",
-   "name": "백 번째 리뷰",
-   "hall": "뮤즈라이브",
-   "seats": 237
-  },
-  {
-   "date": "2026-12-13",
-   "start": "16:00",
-   "end": "18:00",
-   "endEstimated": false,
-   "showId": "PF304126",
-   "name": "박지현 팬콘서트, 멤버쉽 시즌2: 박지현 어워즈 [서울]",
-   "hall": "올림픽홀",
-   "seats": 2452
-  },
-  {
-   "date": "2026-12-13",
-   "start": "17:00",
-   "end": "19:00",
-   "endEstimated": false,
-   "showId": "PF307883",
-   "name": "최유리 콘서트: 머무름 [서울 (앵콜) ]",
-   "hall": "티켓링크 라이브 아레나 (핸드볼경기장)",
-   "seats": 5003
-  },
-  {
-   "date": "2026-12-13",
-   "start": "17:00",
-   "end": "19:00",
-   "endEstimated": false,
-   "showId": "PF302745",
-   "name": "DAVICHI CONCERT: IN OUR SCENES",
-   "hall": "KSPO DOME(체조경기장)",
-   "seats": 15000
-  },
   {
    "date": "2026-12-16",
    "start": "19:30",
@@ -891,6 +802,26 @@
   },
   {
    "date": "2027-01-12",
+   "start": "14:00",
+   "end": "15:10",
+   "endEstimated": false,
+   "showId": "PF306264",
+   "name": "사랑의 하츄핑: 고래보석의 전설 [서울 송파]",
+   "hall": "우리금융아트홀(역도경기장)",
+   "seats": 1184
+  },
+  {
+   "date": "2027-01-13",
+   "start": "11:00",
+   "end": "12:10",
+   "endEstimated": false,
+   "showId": "PF306264",
+   "name": "사랑의 하츄핑: 고래보석의 전설 [서울 송파]",
+   "hall": "우리금융아트홀(역도경기장)",
+   "seats": 1184
+  },
+  {
+   "date": "2027-01-13",
    "start": "14:00",
    "end": "15:10",
    "endEstimated": false,
