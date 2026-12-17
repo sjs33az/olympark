@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-16 18:06",
+ "updatedAt": "2026-12-17 10:17",
  "source": "KOPIS 공연예술통합전산망",
  "range": [
-  "2026-12-16",
-  "2027-01-15"
+  "2026-12-17",
+  "2027-01-16"
  ],
  "shows": [
   {
@@ -229,16 +229,6 @@
   }
  ],
  "sessions": [
-  {
-   "date": "2026-12-16",
-   "start": "19:30",
-   "end": "21:30",
-   "endEstimated": false,
-   "showId": "PF293285",
-   "name": "최현우 30주년 기념 공연: LEGACY",
-   "hall": "우리금융아트홀(역도경기장)",
-   "seats": 1184
-  },
   {
    "date": "2026-12-17",
    "start": "19:30",
@@ -933,6 +923,76 @@
    "date": "2027-01-15",
    "start": "20:00",
    "end": "22:10",
+   "endEstimated": true,
+   "showId": "PF306428",
+   "name": "HYUKOH 33 TOUR [서울]",
+   "hall": "올림픽홀",
+   "seats": 2452
+  },
+  {
+   "date": "2027-01-16",
+   "start": "11:00",
+   "end": "12:10",
+   "endEstimated": false,
+   "showId": "PF306264",
+   "name": "사랑의 하츄핑: 고래보석의 전설 [서울 송파]",
+   "hall": "우리금융아트홀(역도경기장)",
+   "seats": 1184
+  },
+  {
+   "date": "2027-01-16",
+   "start": "14:00",
+   "end": "15:10",
+   "endEstimated": false,
+   "showId": "PF306264",
+   "name": "사랑의 하츄핑: 고래보석의 전설 [서울 송파]",
+   "hall": "우리금융아트홀(역도경기장)",
+   "seats": 1184
+  },
+  {
+   "date": "2027-01-16",
+   "start": "14:00",
+   "end": "15:10",
+   "endEstimated": false,
+   "showId": "PF305700",
+   "name": "폭풍우 치는 밤에",
+   "hall": "뮤즈라이브",
+   "seats": 237
+  },
+  {
+   "date": "2027-01-16",
+   "start": "16:30",
+   "end": "17:40",
+   "endEstimated": false,
+   "showId": "PF306264",
+   "name": "사랑의 하츄핑: 고래보석의 전설 [서울 송파]",
+   "hall": "우리금융아트홀(역도경기장)",
+   "seats": 1184
+  },
+  {
+   "date": "2027-01-16",
+   "start": "17:00",
+   "end": "19:15",
+   "endEstimated": true,
+   "showId": "PF308030",
+   "name": "TAEYEON CONCERT: F.L.Y. [서울]",
+   "hall": "KSPO DOME(체조경기장)",
+   "seats": 15000
+  },
+  {
+   "date": "2027-01-16",
+   "start": "18:00",
+   "end": "20:30",
+   "endEstimated": false,
+   "showId": "PF308017",
+   "name": "이준호 팬콘서트: Twilight",
+   "hall": "티켓링크 라이브 아레나 (핸드볼경기장)",
+   "seats": 5003
+  },
+  {
+   "date": "2027-01-16",
+   "start": "18:00",
+   "end": "20:10",
    "endEstimated": true,
    "showId": "PF306428",
    "name": "HYUKOH 33 TOUR [서울]",
