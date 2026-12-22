@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-20 07:45",
+ "updatedAt": "2026-12-22 10:57",
  "source": "KOPIS 공연예술통합전산망",
  "range": [
-  "2026-12-20",
-  "2027-01-19"
+  "2026-12-22",
+  "2027-01-21"
  ],
  "shows": [
   {
@@ -72,19 +72,6 @@
    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307364_261124_144943.jpg"
   },
   {
-   "id": "PF307353",
-   "name": "XIA Musical Concert with Orchestra Vol.9",
-   "hall": "티켓링크 라이브 아레나 (핸드볼경기장)",
-   "seats": 5003,
-   "from": "2026-12-18",
-   "to": "2026-12-20",
-   "runtimeMin": 120,
-   "runtimeEstimated": false,
-   "timesText": "금요일(19:30), 토요일(18:00), 일요일(17:00)",
-   "state": "공연중",
-   "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307353_261124_135924.gif"
-  },
-  {
    "id": "PF307297",
    "name": "THE BOYZ CONCERT: ZENERATION Ⅲ",
    "hall": "KSPO DOME(체조경기장)",
@@ -109,19 +96,6 @@
    "timesText": "토요일(18:00), 일요일(16:00)",
    "state": "공연예정",
    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307132_261120_162245.gif"
-  },
-  {
-   "id": "PF307107",
-   "name": "DAY6 Special Concert: The Present",
-   "hall": "KSPO DOME(체조경기장)",
-   "seats": 15000,
-   "from": "2026-12-18",
-   "to": "2026-12-20",
-   "runtimeMin": 135,
-   "runtimeEstimated": true,
-   "timesText": "금요일(19:00), 토요일(18:00), 일요일(17:00)",
-   "state": "공연중",
-   "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307107_261120_144210.gif"
   },
   {
    "id": "PF306428",
@@ -176,19 +150,6 @@
    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF305700_261109_104218.gif"
   },
   {
-   "id": "PF304645",
-   "name": "자우림 단독 콘서트: MIDNIGHT EXPRESS [서울]",
-   "hall": "올림픽홀",
-   "seats": 2452,
-   "from": "2026-12-18",
-   "to": "2026-12-20",
-   "runtimeMin": 120,
-   "runtimeEstimated": false,
-   "timesText": "금요일(20:00), 토요일(18:00), 일요일(17:00)",
-   "state": "공연중",
-   "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF304645_261028_104244.gif"
-  },
-  {
    "id": "PF302732",
    "name": "박진영 콘서트: WET",
    "hall": "올림픽홀",
@@ -229,56 +190,6 @@
   }
  ],
  "sessions": [
-  {
-   "date": "2026-12-20",
-   "start": "14:00",
-   "end": "16:00",
-   "endEstimated": false,
-   "showId": "PF293285",
-   "name": "최현우 30주년 기념 공연: LEGACY",
-   "hall": "우리금융아트홀(역도경기장)",
-   "seats": 1184
-  },
-  {
-   "date": "2026-12-20",
-   "start": "15:00",
-   "end": "16:20",
-   "endEstimated": false,
-   "showId": "PF286543",
-   "name": "백 번째 리뷰",
-   "hall": "뮤즈라이브",
-   "seats": 237
-  },
-  {
-   "date": "2026-12-20",
-   "start": "17:00",
-   "end": "19:00",
-   "endEstimated": false,
-   "showId": "PF307353",
-   "name": "XIA Musical Concert with Orchestra Vol.9",
-   "hall": "티켓링크 라이브 아레나 (핸드볼경기장)",
-   "seats": 5003
-  },
-  {
-   "date": "2026-12-20",
-   "start": "17:00",
-   "end": "19:15",
-   "endEstimated": true,
-   "showId": "PF307107",
-   "name": "DAY6 Special Concert: The Present",
-   "hall": "KSPO DOME(체조경기장)",
-   "seats": 15000
-  },
-  {
-   "date": "2026-12-20",
-   "start": "17:00",
-   "end": "19:00",
-   "endEstimated": false,
-   "showId": "PF304645",
-   "name": "자우림 단독 콘서트: MIDNIGHT EXPRESS [서울]",
-   "hall": "올림픽홀",
-   "seats": 2452
-  },
   {
    "date": "2026-12-23",
    "start": "19:30",
@@ -961,6 +872,46 @@
   },
   {
    "date": "2027-01-19",
+   "start": "14:00",
+   "end": "15:10",
+   "endEstimated": false,
+   "showId": "PF306264",
+   "name": "사랑의 하츄핑: 고래보석의 전설 [서울 송파]",
+   "hall": "우리금융아트홀(역도경기장)",
+   "seats": 1184
+  },
+  {
+   "date": "2027-01-20",
+   "start": "11:00",
+   "end": "12:10",
+   "endEstimated": false,
+   "showId": "PF306264",
+   "name": "사랑의 하츄핑: 고래보석의 전설 [서울 송파]",
+   "hall": "우리금융아트홀(역도경기장)",
+   "seats": 1184
+  },
+  {
+   "date": "2027-01-20",
+   "start": "14:00",
+   "end": "15:10",
+   "endEstimated": false,
+   "showId": "PF306264",
+   "name": "사랑의 하츄핑: 고래보석의 전설 [서울 송파]",
+   "hall": "우리금융아트홀(역도경기장)",
+   "seats": 1184
+  },
+  {
+   "date": "2027-01-21",
+   "start": "11:00",
+   "end": "12:10",
+   "endEstimated": false,
+   "showId": "PF306264",
+   "name": "사랑의 하츄핑: 고래보석의 전설 [서울 송파]",
+   "hall": "우리금융아트홀(역도경기장)",
+   "seats": 1184
+  },
+  {
+   "date": "2027-01-21",
    "start": "14:00",
    "end": "15:10",
    "endEstimated": false,
