@@ -1,11 +1,24 @@
 {
- "updatedAt": "2026-12-23 09:08",
+ "updatedAt": "2026-12-24 08:56",
  "source": "KOPIS 공연예술통합전산망",
  "range": [
-  "2026-12-23",
-  "2027-01-22"
+  "2026-12-24",
+  "2027-01-23"
  ],
  "shows": [
+  {
+   "id": "PF309419",
+   "name": "KC 2st Concert: KOLLECTIVE [서울]",
+   "hall": "올림픽홀",
+   "seats": 2452,
+   "from": "2027-01-23",
+   "to": "2027-01-24",
+   "runtimeMin": 130,
+   "runtimeEstimated": true,
+   "timesText": "토요일 ~ 일요일(17:00)",
+   "state": "공연예정",
+   "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF309419_261222_112827.jpg"
+  },
   {
    "id": "PF308713",
    "name": "서은광 콘서트: LIGHTS ON [서울]",
@@ -81,7 +94,7 @@
    "runtimeMin": 120,
    "runtimeEstimated": false,
    "timesText": "목요일(19:30), 금요일(18:00), 토요일(17:00), 일요일(16:00)",
-   "state": "공연예정",
+   "state": "공연중",
    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307297_261124_101623.jpg"
   },
   {
@@ -159,7 +172,7 @@
    "runtimeMin": 130,
    "runtimeEstimated": true,
    "timesText": "목요일(20:00), 금요일(17:00), 토요일(17:00)",
-   "state": "공연예정",
+   "state": "공연중",
    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF302732_261007_142711.gif"
   },
   {
@@ -203,16 +216,6 @@
   }
  ],
  "sessions": [
-  {
-   "date": "2026-12-23",
-   "start": "19:30",
-   "end": "21:30",
-   "endEstimated": false,
-   "showId": "PF293285",
-   "name": "최현우 30주년 기념 공연: LEGACY",
-   "hall": "우리금융아트홀(역도경기장)",
-   "seats": 1184
-  },
   {
    "date": "2026-12-24",
    "start": "19:30",
@@ -957,6 +960,66 @@
    "date": "2027-01-22",
    "start": "20:00",
    "end": "22:00",
+   "endEstimated": false,
+   "showId": "PF302528",
+   "name": "에픽하이 콘서트",
+   "hall": "KSPO DOME(체조경기장)",
+   "seats": 15000
+  },
+  {
+   "date": "2027-01-23",
+   "start": "11:00",
+   "end": "12:10",
+   "endEstimated": false,
+   "showId": "PF306264",
+   "name": "사랑의 하츄핑: 고래보석의 전설 [서울 송파]",
+   "hall": "우리금융아트홀(역도경기장)",
+   "seats": 1184
+  },
+  {
+   "date": "2027-01-23",
+   "start": "14:00",
+   "end": "15:10",
+   "endEstimated": false,
+   "showId": "PF306264",
+   "name": "사랑의 하츄핑: 고래보석의 전설 [서울 송파]",
+   "hall": "우리금융아트홀(역도경기장)",
+   "seats": 1184
+  },
+  {
+   "date": "2027-01-23",
+   "start": "14:00",
+   "end": "15:10",
+   "endEstimated": false,
+   "showId": "PF305700",
+   "name": "폭풍우 치는 밤에",
+   "hall": "뮤즈라이브",
+   "seats": 237
+  },
+  {
+   "date": "2027-01-23",
+   "start": "16:30",
+   "end": "17:40",
+   "endEstimated": false,
+   "showId": "PF306264",
+   "name": "사랑의 하츄핑: 고래보석의 전설 [서울 송파]",
+   "hall": "우리금융아트홀(역도경기장)",
+   "seats": 1184
+  },
+  {
+   "date": "2027-01-23",
+   "start": "17:00",
+   "end": "19:10",
+   "endEstimated": true,
+   "showId": "PF309419",
+   "name": "KC 2st Concert: KOLLECTIVE [서울]",
+   "hall": "올림픽홀",
+   "seats": 2452
+  },
+  {
+   "date": "2027-01-23",
+   "start": "18:00",
+   "end": "20:00",
    "endEstimated": false,
    "showId": "PF302528",
    "name": "에픽하이 콘서트",
