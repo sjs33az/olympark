@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-26 08:41",
+ "updatedAt": "2026-12-27 08:22",
  "source": "KOPIS 공연예술통합전산망",
  "range": [
-  "2026-12-26",
-  "2027-01-25"
+  "2026-12-27",
+  "2027-01-26"
  ],
  "shows": [
   {
@@ -163,19 +163,6 @@
    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF305700_261109_104218.gif"
   },
   {
-   "id": "PF302732",
-   "name": "박진영 콘서트: WET",
-   "hall": "올림픽홀",
-   "seats": 2452,
-   "from": "2026-12-24",
-   "to": "2026-12-26",
-   "runtimeMin": 130,
-   "runtimeEstimated": true,
-   "timesText": "목요일(20:00), 금요일(17:00), 토요일(17:00)",
-   "state": "공연중",
-   "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF302732_261007_142711.gif"
-  },
-  {
    "id": "PF302528",
    "name": "에픽하이 콘서트",
    "hall": "KSPO DOME(체조경기장)",
@@ -216,66 +203,6 @@
   }
  ],
  "sessions": [
-  {
-   "date": "2026-12-26",
-   "start": "15:00",
-   "end": "17:00",
-   "endEstimated": false,
-   "showId": "PF293285",
-   "name": "최현우 30주년 기념 공연: LEGACY",
-   "hall": "우리금융아트홀(역도경기장)",
-   "seats": 1184
-  },
-  {
-   "date": "2026-12-26",
-   "start": "15:00",
-   "end": "16:20",
-   "endEstimated": false,
-   "showId": "PF286543",
-   "name": "백 번째 리뷰",
-   "hall": "뮤즈라이브",
-   "seats": 237
-  },
-  {
-   "date": "2026-12-26",
-   "start": "17:00",
-   "end": "19:00",
-   "endEstimated": false,
-   "showId": "PF307297",
-   "name": "THE BOYZ CONCERT: ZENERATION Ⅲ",
-   "hall": "KSPO DOME(체조경기장)",
-   "seats": 15000
-  },
-  {
-   "date": "2026-12-26",
-   "start": "17:00",
-   "end": "19:10",
-   "endEstimated": true,
-   "showId": "PF302732",
-   "name": "박진영 콘서트: WET",
-   "hall": "올림픽홀",
-   "seats": 2452
-  },
-  {
-   "date": "2026-12-26",
-   "start": "18:00",
-   "end": "20:00",
-   "endEstimated": false,
-   "showId": "PF307364",
-   "name": "CRUSH CONCERT: CRUSH H♥UR",
-   "hall": "티켓링크 라이브 아레나 (핸드볼경기장)",
-   "seats": 5003
-  },
-  {
-   "date": "2026-12-26",
-   "start": "19:00",
-   "end": "21:00",
-   "endEstimated": false,
-   "showId": "PF293285",
-   "name": "최현우 30주년 기념 공연: LEGACY",
-   "hall": "우리금융아트홀(역도경기장)",
-   "seats": 1184
-  },
   {
    "date": "2026-12-27",
    "start": "14:00",
@@ -1005,6 +932,26 @@
    "name": "KC 2st Concert: KOLLECTIVE [서울]",
    "hall": "올림픽홀",
    "seats": 2452
+  },
+  {
+   "date": "2027-01-26",
+   "start": "11:00",
+   "end": "12:10",
+   "endEstimated": false,
+   "showId": "PF306264",
+   "name": "사랑의 하츄핑: 고래보석의 전설 [서울 송파]",
+   "hall": "우리금융아트홀(역도경기장)",
+   "seats": 1184
+  },
+  {
+   "date": "2027-01-26",
+   "start": "14:00",
+   "end": "15:10",
+   "endEstimated": false,
+   "showId": "PF306264",
+   "name": "사랑의 하츄핑: 고래보석의 전설 [서울 송파]",
+   "hall": "우리금융아트홀(역도경기장)",
+   "seats": 1184
   }
  ]
 }
