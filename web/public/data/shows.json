@@ -1,23 +1,23 @@
 {
- "updatedAt": "2026-12-28 08:27",
+ "updatedAt": "2026-12-29 11:45",
  "source": "KOPIS 공연예술통합전산망",
  "range": [
-  "2026-12-28",
-  "2027-01-27"
+  "2026-12-29",
+  "2027-01-28"
  ],
  "shows": [
   {
-   "id": "PF309419",
+   "id": "PF309666",
    "name": "KC 2st Concert: KOLLECTIVE [서울]",
    "hall": "올림픽홀",
    "seats": 2452,
-   "from": "2027-01-23",
+   "from": "2027-01-22",
    "to": "2027-01-24",
    "runtimeMin": 130,
    "runtimeEstimated": true,
-   "timesText": "토요일 ~ 일요일(17:00)",
+   "timesText": "금요일(20:00), 토요일 ~ 일요일(17:00)",
    "state": "공연예정",
-   "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF309419_261222_112827.jpg"
+   "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF309666_261228_142635.png"
   },
   {
    "id": "PF308713",
@@ -737,6 +737,16 @@
   {
    "date": "2027-01-22",
    "start": "20:00",
+   "end": "22:10",
+   "endEstimated": true,
+   "showId": "PF309666",
+   "name": "KC 2st Concert: KOLLECTIVE [서울]",
+   "hall": "올림픽홀",
+   "seats": 2452
+  },
+  {
+   "date": "2027-01-22",
+   "start": "20:00",
    "end": "22:00",
    "endEstimated": false,
    "showId": "PF302528",
@@ -789,7 +799,7 @@
    "start": "17:00",
    "end": "19:10",
    "endEstimated": true,
-   "showId": "PF309419",
+   "showId": "PF309666",
    "name": "KC 2st Concert: KOLLECTIVE [서울]",
    "hall": "올림픽홀",
    "seats": 2452
@@ -849,7 +859,7 @@
    "start": "17:00",
    "end": "19:10",
    "endEstimated": true,
-   "showId": "PF309419",
+   "showId": "PF309666",
    "name": "KC 2st Concert: KOLLECTIVE [서울]",
    "hall": "올림픽홀",
    "seats": 2452
@@ -886,6 +896,26 @@
   },
   {
    "date": "2027-01-27",
+   "start": "14:00",
+   "end": "15:10",
+   "endEstimated": false,
+   "showId": "PF306264",
+   "name": "사랑의 하츄핑: 고래보석의 전설 [서울 송파]",
+   "hall": "우리금융아트홀(역도경기장)",
+   "seats": 1184
+  },
+  {
+   "date": "2027-01-28",
+   "start": "11:00",
+   "end": "12:10",
+   "endEstimated": false,
+   "showId": "PF306264",
+   "name": "사랑의 하츄핑: 고래보석의 전설 [서울 송파]",
+   "hall": "우리금융아트홀(역도경기장)",
+   "seats": 1184
+  },
+  {
+   "date": "2027-01-28",
    "start": "14:00",
    "end": "15:10",
    "endEstimated": false,
