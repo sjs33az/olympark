@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-30 10:09",
+ "updatedAt": "2026-12-31 09:52",
  "source": "KOPIS 공연예술통합전산망",
  "range": [
-  "2026-12-30",
-  "2027-01-29"
+  "2026-12-31",
+  "2027-01-30"
  ],
  "shows": [
   {
@@ -133,7 +133,7 @@
    "runtimeMin": 120,
    "runtimeEstimated": false,
    "timesText": "목요일(21:00), 금요일(19:00), 토요일 ~ 일요일(18:00)",
-   "state": "공연예정",
+   "state": "공연중",
    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF305815_261109_145843.gif"
   },
   {
@@ -177,16 +177,6 @@
   }
  ],
  "sessions": [
-  {
-   "date": "2026-12-30",
-   "start": "19:30",
-   "end": "21:30",
-   "endEstimated": false,
-   "showId": "PF293285",
-   "name": "최현우 30주년 기념 공연: LEGACY",
-   "hall": "우리금융아트홀(역도경기장)",
-   "seats": 1184
-  },
   {
    "date": "2026-12-31",
    "start": "19:30",
@@ -961,6 +951,56 @@
    "date": "2027-01-29",
    "start": "19:30",
    "end": "21:30",
+   "endEstimated": false,
+   "showId": "PF309127",
+   "name": "IVE WORLD TOUR: SHOW WHAT I AM (앵콜)",
+   "hall": "KSPO DOME(체조경기장)",
+   "seats": 15000
+  },
+  {
+   "date": "2027-01-30",
+   "start": "11:00",
+   "end": "12:10",
+   "endEstimated": false,
+   "showId": "PF306264",
+   "name": "사랑의 하츄핑: 고래보석의 전설 [서울 송파]",
+   "hall": "우리금융아트홀(역도경기장)",
+   "seats": 1184
+  },
+  {
+   "date": "2027-01-30",
+   "start": "14:00",
+   "end": "15:10",
+   "endEstimated": false,
+   "showId": "PF306264",
+   "name": "사랑의 하츄핑: 고래보석의 전설 [서울 송파]",
+   "hall": "우리금융아트홀(역도경기장)",
+   "seats": 1184
+  },
+  {
+   "date": "2027-01-30",
+   "start": "14:00",
+   "end": "15:10",
+   "endEstimated": false,
+   "showId": "PF305700",
+   "name": "폭풍우 치는 밤에",
+   "hall": "뮤즈라이브",
+   "seats": 237
+  },
+  {
+   "date": "2027-01-30",
+   "start": "16:30",
+   "end": "17:40",
+   "endEstimated": false,
+   "showId": "PF306264",
+   "name": "사랑의 하츄핑: 고래보석의 전설 [서울 송파]",
+   "hall": "우리금융아트홀(역도경기장)",
+   "seats": 1184
+  },
+  {
+   "date": "2027-01-30",
+   "start": "18:00",
+   "end": "20:00",
    "endEstimated": false,
    "showId": "PF309127",
    "name": "IVE WORLD TOUR: SHOW WHAT I AM (앵콜)",
